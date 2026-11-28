@@ -1,6 +1,5 @@
 #!/bin/bash -e
 echo "Creating project..."
-pwd
 mkdir project
 cd project
 git init
